@@ -1,0 +1,6 @@
+.codegraph
+/target
+bench/.venv/
+bench/.pytest_cache/
+bench/results/
+**/__pycache__/

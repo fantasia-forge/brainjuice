@@ -1,0 +1,26 @@
+# ~/.config/brainjuice/keyring.toml
+# Configure API keys and monitoring credentials by provider.
+# brainjuice rotates active indices per provider in-place.
+
+[active]
+google = 0
+
+[[keys]]
+provider = "google"
+name = "A"
+api_key = "REPLACE_ME"
+
+[[keys]]
+provider = "google"
+name = "B"
+api_key = "REPLACE_ME"
+
+[[keys]]
+provider = "opencode"
+name = "main"
+api_key = "oc_REPLACE_ME"
+
+[[keys]]
+provider = "zenmux-monitor"
+name = "monitor"
+api_key = "REPLACE_ME"

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#17224D"/>
+      <stop offset="100%" stop-color="#090D1F"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2C14E" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#D97706" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090D1F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="120" y1="160" x2="400" y2="440">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="50%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="drop-fill" x1="25%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6D6"/>
+      <stop offset="40%" stop-color="#F2C14E"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="juice-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="juice-front" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="35%" stop-color="#F2C14E"/>
+      <stop offset="78%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <path id="brain-cavity"
+          d="M 256 196
+             C 272 172, 318 174, 332 198
+             C 362 194, 392 220, 384 250
+             C 412 264, 412 308, 390 328
+             C 392 356, 364 378, 334 370
+             C 330 394, 304 404, 280 394
+             C 266 388, 258 378, 256 368
+             C 242 376, 212 378, 194 366
+             C 158 372, 126 350, 128 322
+             C 100 304, 100 258, 128 244
+             C 122 214, 152 188, 184 196
+             C 198 172, 240 172, 256 196 Z"/>
+    <clipPath id="brain-clip">
+      <use href="#brain-cavity"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded squircle background matching Fantasia Forge icon chart -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- Subtle warm aura behind droplet and brain -->
+  <circle cx="256" cy="120" r="68" fill="url(#aura)"/>
+  <circle cx="256" cy="292" r="185" fill="url(#aura)" opacity="0.55"/>
+
+  <!-- Brain stem -->
+  <path d="M 284 394 C 292 412, 294 426, 292 438 L 314 438 C 316 424, 314 408, 306 392"
+        fill="#0B1128" stroke="url(#gold)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Dark interior vessel base -->
+  <use href="#brain-cavity" fill="#0B1128"/>
+
+  <!-- Liquid metabolic energy pool (~50% level) clipped to brain cavity -->
+  <g clip-path="url(#brain-clip)">
+    <!-- Back meniscus wave -->
+    <path d="M 90 282 Q 170 306, 256 284 T 425 282 L 425 420 L 90 420 Z"
+          fill="url(#juice-back)" opacity="0.82"/>
+    <!-- Front golden juice wave -->
+    <path d="M 90 284 Q 172 262, 256 286 T 425 284 L 425 420 L 90 420 Z"
+          fill="url(#juice-front)" opacity="0.96"/>
+    <!-- Meniscus specular ribbon -->
+    <path d="M 90 284 Q 172 262, 256 286 T 425 284"
+          fill="none" stroke="#FFF6D6" stroke-width="3.5" opacity="0.78"/>
+    <!-- Subtle inner shadow under meniscus -->
+    <ellipse cx="300" cy="366" rx="46" ry="20" fill="#9A3412" opacity="0.28"/>
+    <!-- Effervescent juice bubbles -->
+    <circle cx="176" cy="318" r="4.5" fill="#FFF6D6" opacity="0.75"/>
+    <circle cx="192" cy="332" r="3" fill="#FFF3B0" opacity="0.7"/>
+    <circle cx="206" cy="316" r="2.2" fill="#FFF6D6" opacity="0.65"/>
+  </g>
+
+  <!-- Brain outer contour & anatomical gyri folds -->
+  <use href="#brain-cavity" fill="none" stroke="url(#gold)" stroke-width="11" stroke-linejoin="round"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Central fissure -->
+    <path d="M 256 196 L 256 266"/>
+    <path d="M 256 244 C 248 258, 238 266, 224 268"/>
+    <!-- Left cortex folds -->
+    <path d="M 184 196 C 188 214, 202 222, 214 218"/>
+    <path d="M 206 236 C 218 236, 226 244, 225 256"/>
+    <!-- Right cortex folds -->
+    <path d="M 332 198 C 328 216, 314 224, 302 220"/>
+    <path d="M 308 236 C 296 236, 288 244, 289 256"/>
+    <!-- Temporal / cerebellum ridge -->
+    <path d="M 218 364 C 242 346, 272 340, 294 344"/>
+  </g>
+
+  <!-- Graduated capacity gauge ticks (right side) -->
+  <g stroke="#FFF3B0" stroke-width="4.5" stroke-linecap="round" opacity="0.92">
+    <line x1="330" y1="244" x2="356" y2="244"/>
+    <line x1="342" y1="258" x2="356" y2="258"/>
+    <line x1="342" y1="272" x2="356" y2="272"/>
+    <line x1="330" y1="286" x2="356" y2="286"/>
+    <line x1="342" y1="300" x2="356" y2="300"/>
+    <line x1="342" y1="314" x2="356" y2="314"/>
+    <line x1="330" y1="328" x2="356" y2="328"/>
+    <line x1="342" y1="342" x2="356" y2="342"/>
+  </g>
+
+  <!-- Floating golden energy droplet -->
+  <path d="M 256 72 C 256 72, 286 112, 286 130 A 30 30 0 1 1 226 130 C 226 112, 256 72, 256 72 Z"
+        fill="url(#drop-fill)" stroke="#FFF3B0" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Droplet specular crescent -->
+  <path d="M 244 108 C 236 118, 234 130, 239 140"
+        fill="none" stroke="#FFF6D6" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <!-- 4-point Fantasia Forge sparkle inside droplet -->
+  <path d="M 268 128 L 270.5 135.5 L 278 138 L 270.5 140.5 L 268 148 L 265.5 140.5 L 258 138 L 265.5 135.5 Z"
+        fill="#FFF6D6"/>
+
+  <!-- Stardust motes -->
+  <circle cx="354" cy="168" r="4" fill="#F2C14E" opacity="0.9"/>
+  <circle cx="394" cy="206" r="2.8" fill="#FFF3B0" opacity="0.8"/>
+</svg>
